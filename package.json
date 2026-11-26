@@ -1,0 +1,24 @@
+{
+  "name": "free-language-learning-directory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A verified, plain-English directory of genuinely free language-learning resources, with a printable comparison sheet and a maintenance checklist.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "language-learning",
+    "free-resources",
+    "open-textbooks",
+    "public-library",
+    "accessibility"
+  ],
+  "author": "Asdale Dynamics, LLC",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

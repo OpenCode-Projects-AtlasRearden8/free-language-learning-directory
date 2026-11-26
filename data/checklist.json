@@ -1,0 +1,55 @@
+{
+  "title": "Maintenance Checklist",
+  "cadence": "Run this checklist every quarter, and again whenever a listed app changes its pricing or an exam board changes its format.",
+  "estimated_time": "45 to 60 minutes",
+  "items": [
+    {
+      "task": "Open every external link and replace dead or redirected URLs.",
+      "why": "Links rot fastest on community, government, and exam-board sites."
+    },
+    {
+      "task": "Confirm each freemium entry still has a usable free tier.",
+      "why": "Companies quietly move core features behind a paywall."
+    },
+    {
+      "task": "Re-check library availability for Mango, Transparent Language, Libby, and Hoopla.",
+      "why": "Library subscriptions are renewed locally and can disappear between renewals."
+    },
+    {
+      "task": "Verify exam names, levels, and sample-paper pages against the official board.",
+      "why": "Exam formats and level names change, and old PDFs circulate for years."
+    },
+    {
+      "task": "Test each entry on the platforms it claims to support.",
+      "why": "A web app that works on desktop may be unusable on a phone, or the reverse."
+    },
+    {
+      "task": "Re-read the accessibility notes and correct anything that overstates support.",
+      "why": "Accessibility claims age quickly and are the easiest thing to get wrong."
+    },
+    {
+      "task": "Run npm test and fix every failure before publishing.",
+      "why": "The tests check required fields, local links, word counts, and banned filler text."
+    },
+    {
+      "task": "Regenerate the static HTML and Markdown with npm run build.",
+      "why": "The site is generated from data/resources.json, so stale output is a correctness bug."
+    },
+    {
+      "task": "Update the updated date and version in data/resources.json and STATUS.md.",
+      "why": "Readers need to know how fresh the directory is."
+    },
+    {
+      "task": "Remove any entry that now requires payment, a trial, or a credit card.",
+      "why": "The directory's promise is that every entry is usable without paying."
+    },
+    {
+      "task": "Spot-check three random entries by actually using them for ten minutes.",
+      "why": "A link can be alive while the free experience has quietly become unusable."
+    },
+    {
+      "task": "Commit the regenerated files with a plain message such as Update resource review.",
+      "why": "One review, one commit keeps the history easy to audit."
+    }
+  ]
+}
