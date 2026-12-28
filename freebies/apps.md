@@ -4,7 +4,7 @@
 
 Self-study apps and spaced-repetition tools with a genuinely usable free tier or an open-source license. These are the tools you open on a phone or laptop when you have ten minutes.
 
-**5 entries.** Every entry is usable without paying; freemium entries are labeled.
+**6 entries.** Every entry is usable without paying; freemium entries are labeled.
 
 | Resource | Cost | Platform | Account | Accessibility |
 | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@ Self-study apps and spaced-repetition tools with a genuinely usable free tier or
 | [Duolingo](https://www.duolingo.com/) | Free with ads; Super Duolingo is optional and paid. | Web, iOS, Android | Free account required to save progress. | Adjustable text size, a high-contrast option, and screen-reader support on some platforms; speaking exercises may need workarounds. |
 | [Clozemaster](https://www.clozemaster.com/) | Free tier; Pro is optional and paid. | Web, iOS, Android | Free account required to save progress. | Mostly text-based with keyboard play on the web; mobile accessibility is limited and worth testing. |
 | [Memrise](https://www.memrise.com/) | Free tier; Pro is optional and paid. | Web, iOS, Android | Free account required. | Video clips and captions vary by course; screen-reader support is partial. |
+| [Parle Français](https://getparle.app/app/) | The first four speaking missions and all 35 sound references are free. The full course requires Premium. | iPhone, iPad, Android phones | No Parle account needed. | Scenes have French subtitles. Individual lines can be replayed. Recording a reply requires microphone access. |
 
 ## Details
 
@@ -75,6 +76,18 @@ Self-study apps and spaced-repetition tools with a genuinely usable free tier or
 - **Notes:** Community courses vary in quality; check the creator and the last update date.
 - **Last checked:** 2026-11-26
 - **Link:** <https://www.memrise.com/>
+
+### Parle Français
+
+- **Cost:** The first four speaking missions and all 35 sound references are free. The full course requires Premium.
+- **Cost type:** Free tier
+- **Platform:** iPhone, iPad, Android phones
+- **Account:** No Parle account needed.
+- **Accessibility:** Scenes have French subtitles. Individual lines can be replayed. Recording a reply requires microphone access.
+- **Best for:** Beginning French speakers practising a short exchange aloud.
+- **Notes:** Try giving your name in the introductions lesson. Word matching shows what speech recognition detected and cannot grade an accent.
+- **Last checked:** 2026-12-28
+- **Link:** <https://getparle.app/app/>
 
 ---
 

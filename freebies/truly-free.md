@@ -2,7 +2,7 @@
 
 These entries do not require a subscription, a trial signup, or a library card. Some have optional paid extras (for example, Anki's iOS app), but the core resource is free.
 
-**20 entries.** Updated 2026-11-26.
+**20 entries.** Updated 2026-12-28.
 
 | Resource | Category | Cost | Platform | Account | Accessibility |
 | --- | --- | --- | --- | --- | --- |

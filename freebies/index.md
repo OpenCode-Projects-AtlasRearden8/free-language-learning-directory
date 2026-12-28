@@ -1,6 +1,6 @@
 # Freebies: Free Language-Learning Resources
 
-A dated, plain-English directory of 30 resources that are usable without paying. Updated 2026-11-26.
+A dated, plain-English directory of 31 resources that are usable without paying. Updated 2026-12-28.
 
 > Every entry is usable without paying. Freemium entries are labeled, and the free tier is described. Free trials are not listed.
 
@@ -8,7 +8,7 @@ A dated, plain-English directory of 30 resources that are usable without paying.
 
 | Category | Entries | What it covers |
 | --- | --- | --- |
-| [Apps and Spaced-Repetition Tools](apps.md) | 5 | Self-study apps and spaced-repetition tools with a genuinely usable free tier or an open-source license. These are the tools you open on a phone or laptop when you have ten minutes. |
+| [Apps and Spaced-Repetition Tools](apps.md) | 6 | Self-study apps and spaced-repetition tools with a genuinely usable free tier or an open-source license. These are the tools you open on a phone or laptop when you have ten minutes. |
 | [Public-Library Tools](library.md) | 4 | Software and media your public library card can unlock at no extra cost. Availability varies by library system, so the guide shows you how to check before you sign up for anything. |
 | [Open Textbooks and Public-Domain Courses](textbooks.md) | 6 | Openly licensed textbooks, public-domain government courses, and free reading libraries. These are the long-form backbone of a study plan when an app is not enough. |
 | [Pronunciation Practice](pronunciation.md) | 4 | Tools for hearing, imitating, and checking pronunciation. None of them replace a teacher, but together they make daily speaking practice possible without a subscription. |

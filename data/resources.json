@@ -2,8 +2,8 @@
   "meta": {
     "title": "Free Language Learning Directory",
     "subtitle": "A verified, plain-English guide to resources that stay free",
-    "version": "1.0.0",
-    "updated": "2026-11-26",
+    "version": "1.1.0",
+    "updated": "2026-12-28",
     "publisher": "Asdale Dynamics, LLC",
     "license": "MIT",
     "note": "Every entry is usable without paying. Freemium entries are labeled, and the free tier is described. Free trials are not listed."
@@ -116,6 +116,20 @@
       "best_for": "Beginner phrases with short native-speaker video clips.",
       "notes": "Community courses vary in quality; check the creator and the last update date.",
       "last_checked": "2026-11-26"
+    },
+    {
+      "id": "parle-francais",
+      "name": "Parle Français",
+      "category": "apps",
+      "url": "https://getparle.app/app/",
+      "cost": "The first four speaking missions and all 35 sound references are free. The full course requires Premium.",
+      "cost_type": "freemium",
+      "platform": "iPhone, iPad, Android phones",
+      "account": "No Parle account needed.",
+      "accessibility": "Scenes have French subtitles. Individual lines can be replayed. Recording a reply requires microphone access.",
+      "best_for": "Beginning French speakers practising a short exchange aloud.",
+      "notes": "Try giving your name in the introductions lesson. Word matching shows what speech recognition detected and cannot grade an accent.",
+      "last_checked": "2026-12-28"
     },
     {
       "id": "mango-languages",

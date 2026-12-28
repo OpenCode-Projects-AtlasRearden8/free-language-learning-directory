@@ -8,7 +8,7 @@ Built and maintained by **Asdale Dynamics, LLC**. Licensed under the [MIT Licens
 
 The directory is a small static site plus a set of Markdown freebies pages. All resource data lives in one JSON file, and a dependency-free Node script generates the Markdown and HTML. That keeps the printable comparison sheet, the web pages, and the Markdown lists in sync.
 
-- **30 resources** across six categories.
+- **31 resources** across six categories.
 - **Cost honesty:** truly free, open license, open source, free tier, and library-card access are labeled separately. Free trials are not listed.
 - **Truly free filter:** a no-paywall subset at `truly-free.html` for readers who do not want a subscription, a trial, or a library card.
 - **Accessibility notes** on every entry, with a reminder to test the specific activity you need.
@@ -61,7 +61,7 @@ The problem this solves is described in [idea.md](idea.md).
 
 | Category | Entries | Examples |
 | --- | ---: | --- |
-| Apps and spaced repetition | 5 | Anki, Language Transfer, Duolingo |
+| Apps and spaced repetition | 6 | Anki, Language Transfer, Duolingo |
 | Public-library tools | 4 | Mango Languages, Transparent Language, Libby, Hoopla |
 | Open textbooks and public-domain courses | 6 | COERLL, Open Textbook Library, Live Lingua |
 | Pronunciation | 4 | Forvo, YouGlish, Speechling, IPA chart |
