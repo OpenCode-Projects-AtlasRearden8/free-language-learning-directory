@@ -1,6 +1,6 @@
 # Printable Comparison Sheet
 
-Every entry in the directory, updated 2026-11-26. Print this page or open [comparison.html](../comparison.html) and use the print button for a landscape PDF.
+Every entry in the directory, updated 2026-12-29. Print this page or open [comparison.html](../comparison.html) and use the print button for a landscape PDF.
 
 | Resource | Category | Cost | Platform | Account | Accessibility |
 | --- | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@ Every entry in the directory, updated 2026-11-26. Print this page or open [compa
 | [YouGlish](https://youglish.com/) | Pronunciation | Free | Web | None. | Video-heavy; captions and keyboard controls vary, so test with your setup. |
 | [Speechling](https://speechling.com/) | Pronunciation | Free tier | Web, iOS, Android | Free account required. | Audio recording and playback; screen-reader support is limited. |
 | [International Phonetic Association](https://www.internationalphoneticassociation.org/) | Pronunciation | Free | Web, PDF | None. | The PDF chart is image-based in places, so screen-reader users may need a text description. |
+| [One Tone Off](https://zigrove.com/learn/one-tone-off.html) | Pronunciation | Free | Web | None for the game. | Replay the audio or use a written pitch clue. Choices show pictures, English, simplified Chinese and pinyin. |
 | [Tandem](https://tandem.net/) | Conversation | Free tier | iOS, Android | Free account and profile required. | Chat, voice, and video; screen-reader support is partial. |
 | [HelloTalk](https://www.hellotalk.com/) | Conversation | Free tier | iOS, Android | Free account required. | Translation, voice, and correction tools; accessibility varies by feature. |
 | [ConversationExchange](https://www.conversationexchange.com/) | Conversation | Free | Web | Free account required to contact partners. | Plain web forms and email; generally screen-reader friendly. |

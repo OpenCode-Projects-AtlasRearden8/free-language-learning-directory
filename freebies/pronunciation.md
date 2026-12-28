@@ -4,7 +4,7 @@
 
 Tools for hearing, imitating, and checking pronunciation. None of them replace a teacher, but together they make daily speaking practice possible without a subscription.
 
-**4 entries.** Every entry is usable without paying; freemium entries are labeled.
+**5 entries.** Every entry is usable without paying; freemium entries are labeled.
 
 | Resource | Cost | Platform | Account | Accessibility |
 | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@ Tools for hearing, imitating, and checking pronunciation. None of them replace a
 | [YouGlish](https://youglish.com/) | Free; no paid tier. | Web | None. | Video-heavy; captions and keyboard controls vary, so test with your setup. |
 | [Speechling](https://speechling.com/) | Free tier with limited feedback; paid plans add coaching. | Web, iOS, Android | Free account required. | Audio recording and playback; screen-reader support is limited. |
 | [International Phonetic Association](https://www.internationalphoneticassociation.org/) | Free chart; the printed handbook is paid. | Web, PDF | None. | The PDF chart is image-based in places, so screen-reader users may need a text description. |
+| [One Tone Off](https://zigrove.com/learn/one-tone-off.html) | All three rounds are free. | Web | None for the game. | Replay the audio or use a written pitch clue. Choices show pictures, English, simplified Chinese and pinyin. |
 
 ## Details
 
@@ -62,6 +63,18 @@ Tools for hearing, imitating, and checking pronunciation. None of them replace a
 - **Notes:** Use it with a dictionary that shows IPA for your target language.
 - **Last checked:** 2026-11-26
 - **Link:** <https://www.internationalphoneticassociation.org/>
+
+### One Tone Off
+
+- **Cost:** All three rounds are free.
+- **Cost type:** Free
+- **Platform:** Web
+- **Account:** None for the game.
+- **Accessibility:** Replay the audio or use a written pitch clue. Choices show pictures, English, simplified Chinese and pinyin.
+- **Best for:** Hearing the difference between Mandarin words such as shū (book) and shù (tree).
+- **Notes:** Three fixed pairs with synthetic audio. Choose an answer, then replay both words to compare. No speech scoring.
+- **Last checked:** 2026-12-29
+- **Link:** <https://zigrove.com/learn/one-tone-off.html>
 
 ---
 

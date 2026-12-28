@@ -706,7 +706,7 @@ async function guideHtml(guide) {
   const body = `<article class="prose">
 <p class="meta"><a href="index.html">All guides</a> &middot; Download the <a href="${guide.file}">Markdown version</a></p>
 ${rendered}
-<p class="meta">Maintained by Asdale Dynamics, LLC. Last reviewed ${esc(data.meta.updated)}.</p>
+<p class="meta">Maintained by Asdale Dynamics, LLC. Directory updated ${esc(data.meta.updated)}.</p>
 </article>`;
 
   return page({
