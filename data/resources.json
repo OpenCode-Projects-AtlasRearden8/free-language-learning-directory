@@ -2,8 +2,8 @@
   "meta": {
     "title": "Free Language Learning Directory",
     "subtitle": "A verified, plain-English guide to resources that stay free",
-    "version": "1.0.0",
-    "updated": "2026-11-26",
+    "version": "1.0.1",
+    "updated": "2026-12-29",
     "publisher": "Asdale Dynamics, LLC",
     "license": "MIT",
     "note": "Every entry is usable without paying. Freemium entries are labeled, and the free tier is described. Free trials are not listed."
@@ -312,6 +312,20 @@
       "best_for": "Learning the IPA symbols behind dictionary pronunciations.",
       "notes": "Use it with a dictionary that shows IPA for your target language.",
       "last_checked": "2026-11-26"
+    },
+    {
+      "id": "one-tone-off",
+      "name": "One Tone Off",
+      "category": "pronunciation",
+      "url": "https://zigrove.com/learn/one-tone-off.html",
+      "cost": "All three rounds are free.",
+      "cost_type": "free",
+      "platform": "Web",
+      "account": "None for the game.",
+      "accessibility": "Replay the audio or use a written pitch clue. Choices show pictures, English, simplified Chinese and pinyin.",
+      "best_for": "Hearing the difference between Mandarin words such as shū (book) and shù (tree).",
+      "notes": "Three fixed pairs with synthetic audio. Choose an answer, then replay both words to compare. No speech scoring.",
+      "last_checked": "2026-12-29"
     },
     {
       "id": "tandem",

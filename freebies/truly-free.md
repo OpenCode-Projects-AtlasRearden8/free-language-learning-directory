@@ -2,7 +2,7 @@
 
 These entries do not require a subscription, a trial signup, or a library card. Some have optional paid extras (for example, Anki's iOS app), but the core resource is free.
 
-**20 entries.** Updated 2026-11-26.
+**21 entries.** Updated 2026-12-29.
 
 | Resource | Category | Cost | Platform | Account | Accessibility |
 | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ These entries do not require a subscription, a trial signup, or a library card. 
 | [Forvo](https://forvo.com/) | Pronunciation | Free to listen; some features require an account. | Web, iOS, Android | Optional free account for downloads and contributions. | Simple text-and-audio pages; screen-reader support is basic but usable. |
 | [YouGlish](https://youglish.com/) | Pronunciation | Free; no paid tier. | Web | None. | Video-heavy; captions and keyboard controls vary, so test with your setup. |
 | [International Phonetic Association](https://www.internationalphoneticassociation.org/) | Pronunciation | Free chart; the printed handbook is paid. | Web, PDF | None. | The PDF chart is image-based in places, so screen-reader users may need a text description. |
+| [One Tone Off](https://zigrove.com/learn/one-tone-off.html) | Pronunciation | All three rounds are free. | Web | None for the game. | Replay the audio or use a written pitch clue. Choices show pictures, English, simplified Chinese and pinyin. |
 | [ConversationExchange](https://www.conversationexchange.com/) | Conversation | Free; no paid tier. | Web | Free account required to contact partners. | Plain web forms and email; generally screen-reader friendly. |
 | [r/language_exchange](https://www.reddit.com/r/language_exchange/) | Conversation | Free; no paid tier. | Web, iOS, Android | Free Reddit account required to post. | Standard Reddit interface; screen-reader support varies by app. |
 | [TOEFL iBT Free Practice Test (ETS)](https://www.ets.org/toefl/test-takers/ibt/prepare/free-practice-test.html) | Exams | Free sample test; official prep products are paid. | Web, PDF | An ETS account may be required for some downloads. | Materials are PDF and web; ETS offers disability accommodations for the real exam. |

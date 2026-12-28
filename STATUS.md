@@ -2,23 +2,23 @@
 
 **Project:** Free Language Learning Directory
 **Publisher:** Asdale Dynamics, LLC
-**Version:** 1.0.0
-**Last reviewed:** 2026-11-26
+**Version:** 1.0.1
+**Last updated:** 2026-12-29 (One Tone Off added; existing entries retain their original review dates)
 
 ## What was built
 
-A local-first directory of 30 free language-learning resources across six categories:
+A local-first directory of 31 free language-learning resources across six categories:
 
 - Apps and spaced-repetition tools (5)
 - Public-library tools (4)
 - Open textbooks and public-domain courses (6)
-- Pronunciation practice (4)
+- Pronunciation practice (5)
 - Conversation and language exchange (4)
 - Official exam guides and sample tests (7)
 
 Every entry records cost, cost type, platform, account needs, accessibility notes, best use, caveats, and the date it was reviewed. The resource data lives in `data/resources.json`; a dependency-free Node script generates the Markdown freebies pages, the static HTML directory, the printable comparison sheet, the printable maintenance checklist, and a no-paywall subset.
 
-The no-paywall subset at `truly-free.html` (and `freebies/truly-free.md`) contains 20 entries whose cost type is free, open, or open source. It deliberately excludes the six freemium tools and the four library-card tools, which remain in the full directory with their cost labels.
+The no-paywall subset at `truly-free.html` (and `freebies/truly-free.md`) contains 21 entries whose cost type is free, open, or open source. It deliberately excludes the six freemium tools and the four library-card tools, which remain in the full directory with their cost labels.
 
 The project also includes five substantive guides:
 
@@ -54,7 +54,7 @@ To update the directory, edit `data/resources.json`, run `npm run build`, then `
 | Apps | `freebies/apps.md` | 5 entries |
 | Public-library tools | `freebies/library.md` | 4 entries |
 | Open textbooks | `freebies/textbooks.md` | 6 entries |
-| Pronunciation practice | `freebies/pronunciation.md` | 4 entries |
+| Pronunciation practice | `freebies/pronunciation.md` | 5 entries |
 | Conversation practice | `freebies/conversation.md` | 4 entries |
 | Official exam guides | `freebies/exams.md` | 7 entries |
 | Cost, platform, account, accessibility per entry | `data/resources.json` and every generated page | Required-field test checks all four |
