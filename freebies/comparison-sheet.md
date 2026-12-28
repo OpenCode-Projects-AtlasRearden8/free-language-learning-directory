@@ -1,6 +1,6 @@
 # Printable Comparison Sheet
 
-Every entry in the directory, updated 2026-11-26. Print this page or open [comparison.html](../comparison.html) and use the print button for a landscape PDF.
+Every entry in the directory, updated 2026-12-28. Print this page or open [comparison.html](../comparison.html) and use the print button for a landscape PDF.
 
 | Resource | Category | Cost | Platform | Account | Accessibility |
 | --- | --- | --- | --- | --- | --- |
@@ -9,6 +9,7 @@ Every entry in the directory, updated 2026-11-26. Print this page or open [compa
 | [Duolingo](https://www.duolingo.com/) | Apps | Free tier | Web, iOS, Android | Free account required to save progress. | Adjustable text size, a high-contrast option, and screen-reader support on some platforms; speaking exercises may need workarounds. |
 | [Clozemaster](https://www.clozemaster.com/) | Apps | Free tier | Web, iOS, Android | Free account required to save progress. | Mostly text-based with keyboard play on the web; mobile accessibility is limited and worth testing. |
 | [Memrise](https://www.memrise.com/) | Apps | Free tier | Web, iOS, Android | Free account required. | Video clips and captions vary by course; screen-reader support is partial. |
+| [Parle Français](https://getparle.app/app/) | Apps | Free tier | iPhone, iPad, Android phones | No Parle account needed. | Scenes have French subtitles. Individual lines can be replayed. Recording a reply requires microphone access. |
 | [Mango Languages](https://mangolanguages.com/) | Library | Library card | Web, iOS, Android | Library card plus a Mango account created through your library's authenticated link. | Mostly text and audio with adjustable playback; accessibility varies by the library interface, so ask your library. |
 | [Transparent Language Online](https://www.transparent.com/) | Library | Library card | Web, iOS, Android | Library card and a library-specific account. | Text, audio, and speech-recognition activities; screen-reader support is uneven, so test the library link. |
 | [Libby (OverDrive)](https://libbyapp.com/) | Library | Library card | Web, iOS, Android, Kindle | Library card; sign in through your library. | Built-in text scaling, dark mode, and screen-reader support; audiobook controls vary by device. |
